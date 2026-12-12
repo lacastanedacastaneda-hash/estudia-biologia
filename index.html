@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biologia: cèl·lula i nutrició</title>
+<meta name="claude:search" content="Pàgina d'estudi de biologia en català per a ESO: Tema 1 (la cèl·lula, orgànuls, mitosi, transport) i Tema 2 (nutrició, glúcids, lípids, proteïnes, vitamines, plat saludable). Inclou resums corregits, targetes de memòria per girar i un test amb correcció immediata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Quadern verd i rosa: verd per al contingut, rosa per a les correccions i el test */
+  --bg:#f4faf6; --card:#ffffff; --ink:#15302a; --muted:#52695f; --line:#d5e6dc;
+  --accent:#1c8466; --accent-soft:#dff3ea; --pink:#c93a7c; --pink-soft:#fde6f0;
+  --ok:#1c8466; --bad:#b3261e;
+  --f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --f-body:'Lexend','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1b17; --card:#162822; --ink:#e6f2ec; --muted:#9db8ac; --line:#274137;
+  --accent:#4fd1a5; --accent-soft:#17342a; --pink:#ff7db3; --pink-soft:#3a1c2b; --ok:#4fd1a5; --bad:#ff8a80; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0f1b17; --card:#162822; --ink:#e6f2ec; --muted:#9db8ac; --line:#274137;
+  --accent:#4fd1a5; --accent-soft:#17342a; --pink:#ff7db3; --pink-soft:#3a1c2b; --ok:#4fd1a5; --bad:#ff8a80; color-scheme:dark;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--f-body)}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<style>
+header.top{padding:28px 16px 18px;max-width:880px;margin:0 auto}
+header.top .kicker{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:600}
+header.top h1{font-size:clamp(30px,7vw,46px);font-weight:800;margin:6px 0 10px}
+header.top p{margin:0;color:var(--muted);max-width:60ch}
+nav.chips{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.chips .row{max-width:880px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:thin}
+nav.chips button{flex:none;font:500 14px var(--f-body);border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:99px;cursor:pointer}
+nav.chips button:hover{border-color:var(--accent)}
+nav.chips button.pink{border-color:var(--pink);color:var(--pink)}
+</style>
+<header class="top">
+  <div class="kicker">Biologia · ESO</div>
+  <h1>La cèl·lula i la nutrició</h1>
+  <p>Els apunts dels Temes 1 i 2, passats a net i corregits. Llegeix cada bloc, gira les targetes i fes el test al final.</p>
+</header>
+<nav class="chips" aria-label="Seccions"><div class="row">
+  <button data-go="t1">Tema 1 · Cèl·lula</button>
+  <button data-go="organuls">Orgànuls</button>
+  <button data-go="funcions">Funcions</button>
+  <button data-go="mitosi">Mitosi</button>
+  <button data-go="transport">Transport</button>
+  <button data-go="t2">Tema 2 · Nutrició</button>
+  <button data-go="macro">Macronutrients</button>
+  <button data-go="micro">Micronutrients</button>
+  <button data-go="plat">Plat</button>
+  <button data-go="targetes" class="pink">Targetes</button>
+  <button data-go="test" class="pink">Test</button>
+  <button data-go="correccions" class="pink">Correccions</button>
+</div></nav>
+
+<style>
+main{max-width:880px;margin:0 auto;padding:0 16px 64px}
+section{padding-top:36px}
+section>h2{font-size:clamp(24px,5vw,32px);font-weight:800;margin-bottom:6px}
+section>h2 small{display:block;font:600 13px var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+h3{font-size:19px;font-weight:600;margin:22px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.card h3{margin-top:0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid .card{margin:0}
+ul{padding-left:20px;margin:8px 0}
+li{margin:4px 0}
+b,strong{font-weight:600}
+.term{background:var(--accent-soft);padding:1px 6px;border-radius:6px;font-weight:500}
+.fix{background:var(--pink-soft);border-left:4px solid var(--pink);border-radius:8px;padding:8px 12px;margin:10px 0;font-size:15px}
+.fix::before{content:"Corregit · ";font-weight:600;color:var(--pink)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{font-family:var(--f-display);font-size:14px;background:var(--accent-soft)}
+tr:last-child td{border-bottom:0}
+td.c{text-align:center;color:var(--accent);font-weight:600}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font:600 14px var(--f-display);margin-bottom:6px}
+.steps h4{margin:0 0 4px;font:600 17px var(--f-display)}
+.levels{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px}
+.levels li{display:flex;gap:12px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;margin:0}
+.levels .n{font:800 18px var(--f-display);color:var(--accent);min-width:28px}
+.eq{font:500 15px var(--f-body);background:var(--accent-soft);border-radius:10px;padding:10px 14px;margin:10px 0;overflow-x:auto}
+.pill{display:inline-block;font:600 12px var(--f-body);padding:2px 9px;border-radius:99px;margin-right:4px}
+.pill.g{background:var(--accent-soft);color:var(--accent)}
+.pill.p{background:var(--pink-soft);color:var(--pink)}
+</style>
+<main>
+
+<section id="t1">
+  <h2><small>Tema 1</small>Què els hi està passant a les cèl·lules?</h2>
+  <div class="card">
+    <p>La cèl·lula és la <span class="term">unitat mínima de la vida</span>. Per mantenir-se viva necessita fer les tres <b>funcions vitals</b>: <b>relació</b>, <b>nutrició</b> i <b>reproducció</b>.</p>
+  </div>
+  <h3>Dos tipus de cèl·lules</h3>
+  <div class="grid">
+    <div class="card"><h3>Eucariotes</h3><p>Cèl·lules <b>amb nucli</b>: l'ADN està dins del nucli.</p><p><b>Exemples:</b> humans, animals, plantes i fongs.</p></div>
+    <div class="card"><h3>Procariotes</h3><p>Cèl·lules <b>sense nucli</b>: l'ADN està dispers pel citoplasma. Tenen paret, membrana i, de vegades, flagel.</p><p><b>Exemple:</b> bacteris.</p></div>
+  </div>
+  <div class="fix">Als apunts posava «bacteries, fongs» com a procariotes. Els fongs (bolets, llevats) són eucariotes.</div>
+  <h3>Dos tipus d'organismes</h3>
+  <div class="grid">
+    <div class="card"><h3>Unicel·lulars</h3><p>Una sola cèl·lula. Són petits.</p></div>
+    <div class="card"><h3>Pluricel·lulars</h3><p>Conjunt de cèl·lules especialitzades, cadascuna en una feina diferent.</p></div>
+  </div>
+  <p>Els humans som <b>eucariotes pluricel·lulars</b>.</p>
+
+  <h3>Nivells d'organització de la matèria</h3>
+  <ol class="levels">
+    <li><span class="n">1</span><span><b>Subatòmic:</b> protons, neutrons i electrons. Formen els àtoms.</span></li>
+    <li><span class="n">2</span><span><b>Atòmic:</b> àtoms (carboni, sofre…).</span></li>
+    <li><span class="n">3</span><span><b>Molecular:</b> unió d'àtoms mitjançant enllaços (H₂O, lípids, ADN). Formen els orgànuls.</span></li>
+    <li><span class="n">3/4</span><span><b>Orgànuls cel·lulars:</b> el que forma la cèl·lula (cloroplast, aparell de Golgi…).</span></li>
+    <li><span class="n">4</span><span><b>Cel·lular:</b> la cèl·lula, la unitat mínima de vida.</span></li>
+    <li><span class="n">5</span><span><b>Pluricel·lular:</b> teixit (conjunt de cèl·lules) → òrgan (conjunt de teixits) → aparell o sistema (conjunt d'òrgans) → organisme (persona).</span></li>
+    <li><span class="n">6</span><span><b>Població:</b> conjunt d'individus de la mateixa espècie.</span></li>
+    <li><span class="n">7</span><span><b>Ecosistema:</b> les poblacions i el medi on viuen.</span></li>
+  </ol>
+  <div class="fix">Als apunts posava «1 molècula = 1 cèl·lula». Una molècula és molt més petita que una cèl·lula: la cèl·lula està feta de moltes molècules. Els protons, neutrons i electrons formen àtoms (no molècules).</div>
+  <div class="card">
+    <h3>Aparell o sistema?</h3>
+    <ul><li><b>Aparell:</b> òrgans diferents amb funcions diferents (aparell digestiu).</li>
+    <li><b>Sistema:</b> òrgans del mateix tipus de teixit que fan la mateixa funció (sistema nerviós).</li></ul>
+  </div>
+  <h3>Activitat resolta</h3>
+  <div class="tablewrap"><table><tr><th>Element</th><th>Nivell</th><th>Element</th><th>Nivell</th></tr>
+    <tr><td>Cloroplast</td><td>cel·lular (orgànul)</td><td>Sofre</td><td>atòmic</td></tr>
+    <tr><td>Roure</td><td>pluricel·lular</td><td>Neutró</td><td>subatòmic</td></tr>
+    <tr><td>Roureda</td><td>població</td><td>Fulla</td><td>pluricel·lular</td></tr>
+    <tr><td>Lípids</td><td>molecular</td><td>Catalans</td><td>població</td></tr>
+    <tr><td>Carboni</td><td>atòmic</td><td>ADN</td><td>molecular</td></tr>
+    <tr><td>Electró</td><td>subatòmic</td><td>Aparell de Golgi</td><td>cel·lular (orgànul)</td></tr>
+    <tr><td>Antàrtida</td><td>ecosistema</td><td></td><td></td></tr></table></div>
+
+  <h3>La cèl·lula humana per dins</h3>
+  <div class="grid">
+    <div class="card"><h3>Membrana plasmàtica</h3><p>Feta de <b>lípids</b>. Deixa passar aigua i oxigen, però no molècules grans (aquestes necessiten un canal).</p></div>
+    <div class="card"><h3>Citoplasma</h3><p>Conté tots els orgànuls i un medi aquós.</p></div>
+    <div class="card"><h3>Nucli i nuclèol</h3><p>El nucli conté l'<b>ADN</b>, el material genètic. El nuclèol és un «subnucli» dins seu.</p></div>
+  </div>
+  <h3>Les biomolècules</h3>
+  <p>Les cèl·lules estan fetes de biomolècules, formades sobretot per C, H, O i N.</p>
+  <ol class="levels">
+    <li><span class="n">1</span><span><b>Glúcids:</b> font principal d'energia (glucosa), energia ràpida.</span></li>
+    <li><span class="n">2</span><span><b>Lípids:</b> reserva d'energia (emmagatzemada) i part de la membrana plasmàtica.</span></li>
+    <li><span class="n">3</span><span><b>Proteïnes:</b> regulen els processos cel·lulars.</span></li>
+    <li><span class="n">4</span><span><b>Àcids nucleics:</b> constitueixen el material genètic.</span></li>
+  </ol>
+  <div class="card">
+    <h3>L'ADN</h3>
+    <p>Totes les cèl·lules del cos tenen el mateix material genètic.</p>
+    <div class="eq">Molècula llarga → doble hèlix → enrotllat → <b>cromosomes</b> (46 al cos humà)</div>
+    <p>L'ADN és una combinació de quatre «lletres» (<b>A, T, C, G</b>) que diu a les cèl·lules què han de fer.</p>
+  </div>
+  <div class="fix">Als apunts posava «doble eix». L'ADN té forma de doble hèlix.</div>
+</section>
+
+<section id="organuls">
+  <h2><small>Tema 1</small>Els orgànuls</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Orgànul</th><th>Funció</th><th>Animal</th><th>Vegetal</th></tr>
+    <tr><td>Aparell de Golgi</td><td>Empaqueta substàncies, forma vesícules i les envia a l'exterior o a altres parts de la cèl·lula.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Vacúols</td><td>Emmagatzematge, suport hidroestàtic i gestió de residus.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Lisosomes</td><td>Vesícules amb proteïnes capaces de degradar grans molècules en molècules més senzilles.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Centríols</td><td>Dirigeixen els moviments del citoesquelet i intervenen en la divisió cel·lular.</td><td class="c">✓</td><td></td></tr>
+    <tr><td>Ribosomes</td><td>Fabriquen les proteïnes.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Mitocondris</td><td>Centre d'energia: extreuen l'energia dels nutrients orgànics per oxidació.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Reticle endoplasmàtic</td><td>Sintetitza lípids, proteïnes i altres substàncies.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Citoesquelet</td><td>Facilita el trànsit d'orgànuls i vesícules i dona mobilitat a la membrana.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Nucli</td><td>L'orgànul més important: guarda la informació genètica i controla l'activitat cel·lular.</td><td class="c">✓</td><td class="c">✓</td></tr>
+    <tr><td>Paret cel·lular</td><td>Suport mecànic i estructural; protegeix de la pressió osmòtica.</td><td></td><td class="c">✓</td></tr>
+    <tr><td>Cloroplasts</td><td>Fan la fotosíntesi i capten la llum.</td><td></td><td class="c">✓</td></tr>
+    <tr><td>Membrana plasmàtica</td><td>Permeabilitat selectiva, protecció i aïllament. Permet l'intercanvi de substàncies i delimita la cèl·lula.</td><td class="c">✓</td><td class="c">✓</td></tr>
+  </table></div>
+  <div class="fix">Als apunts, el Golgi «expulsa les vesícules a l'interior de la cèl·lula». Les envia cap a l'exterior o cap a altres zones de la cèl·lula. Pregunta al professor si els lisosomes i els vacúols es donen igual en animals i plantes, perquè hi ha llibres que diuen que els lisosomes són només animals.</div>
+  <p>Per al treball d'analogia: la cèl·lula es pot comparar amb una fàbrica (nucli = direcció, mitocondris = central elèctrica, ribosomes = màquines, Golgi = embalatge i correus).</p>
+</section>
+
+<section id="funcions">
+  <h2><small>Tema 1</small>Funcions de la cèl·lula</h2>
+  <h3>Diferenciació cel·lular</h3>
+  <div class="card">
+    <p>La <b>cèl·lula mare</b> és la primera cèl·lula que tenim (el <b>zigot</b>). Encara no s'ha especialitzat i es reprodueix per mitosi, creant <b>cèl·lules filla</b>.</p>
+    <p>La <span class="term">diferenciació cel·lular</span> és el procés pel qual les cèl·lules adopten una estructura, una forma i una funció diferents, tot i tenir el mateix ADN. Quan cal reparar o formar un teixit, les cèl·lules mare es diferencien per fer-ho.</p>
+  </div>
+  <h3>Metabolisme cel·lular</h3>
+  <p>Les cèl·lules necessiten <b>nutrients</b> com a font d'energia. Arriben a la cèl·lula per la sang.</p>
+  <div class="grid">
+    <div class="card"><h3>Catabolisme</h3><p>Agafa una molècula complexa, la <b>trenca</b> en molècules simples i <b>obté energia</b> per a la cèl·lula (procés de degradació).</p></div>
+    <div class="card"><h3>Anabolisme</h3><p>Uneix molècules simples (per exemple, aminoàcids) per fer-ne una de complexa (<b>biosíntesi</b>). <b>Gasta energia</b>.</p></div>
+  </div>
+  <div class="card" style="border-color:var(--accent)">
+    <h3>Respiració cel·lular <span class="pill p">important</span></h3>
+    <p>Té lloc <b>dins del mitocondri</b>. És un procés catabòlic.</p>
+    <div class="eq">glucosa + oxigen → <b>energia</b> + diòxid de carboni + aigua</div>
+    <p>L'aigua: una part l'eliminem (orina, suor, llàgrimes) i una altra part la fem servir. Un esportista té <b>més mitocondris</b> perquè necessita més energia.</p>
+  </div>
+  <div class="fix">Als apunts faltava el diòxid de carboni com a producte de la respiració cel·lular (el que després expulsem pel sistema respiratori).</div>
+</section>
+
+<section id="mitosi">
+  <h2><small>Tema 1</small>Reproducció cel·lular: la mitosi</h2>
+  <p>Les cèl·lules neixen, es reprodueixen i, quan envelleixen, moren. Per reparar lesions i substituir teixits, fan una <b>còpia d'elles mateixes</b> (amb el mateix ADN): és la <span class="term">mitosi</span>. D'una cèl·lula en surten dues de filles idèntiques.</p>
+  <ol class="steps">
+    <li><h4>Interfase</h4>Es dupliquen el material genètic i els centríols. La cèl·lula creix i es prepara per dividir-se.</li>
+    <li><h4>Profase</h4>L'ADN s'empaqueta en cromosomes. Es trenca la membrana nuclear. Els centríols van als pols (costats oposats).</li>
+    <li><h4>Metafase</h4>Els cromosomes se situen al centre. Els centríols i el citoesquelet els mouen amb fibres (microtúbuls).</li>
+    <li><h4>Anafase</h4>El citoesquelet estira dels cromosomes i separa les dues còpies cap a costats oposats.</li>
+    <li><h4>Telofase</h4>Els cromosomes es desempaqueten. Es formen les membranes nuclears i la cèl·lula s'estrangula en dues (citocinesi). Tornen a la interfase.</li>
+  </ol>
+  <div class="fix">A l'anafase, el citoesquelet no «parteix» els cromosomes: separa les dues còpies idèntiques que ja s'havien duplicat a la interfase.</div>
+</section>
+
+<section id="transport">
+  <h2><small>Tema 1</small>La relació: transport de substàncies</h2>
+  <div class="card">
+    <p>La cèl·lula rep estímuls i s'hi adapta. La <span class="term">homeòstasi</span> és la capacitat de mantenir constants les condicions internes (per exemple, la temperatura) tot i els canvis de fora.</p>
+    <p>La <b>membrana plasmàtica</b> és la barrera que envolta la cèl·lula i decideix què hi entra. Està feta de lípids. Quan una molècula no pot travessar-la, passa per camins fets de <b>proteïnes</b>.</p>
+  </div>
+  <h3>Sense gastar energia</h3>
+  <div class="grid">
+    <div class="card"><h3>Difusió simple</h3><p>Els gasos passen lliurement del medi <b>més concentrat al menys concentrat</b>, fins a compensar-se.</p></div>
+    <div class="card"><h3>Difusió facilitada</h3><p>Igual que la simple, però passen a través d'un <b>canal</b> (proteïna).</p></div>
+    <div class="card"><h3>Osmosi</h3><p>És el moviment de l'<b>aigua</b> (H₂O): va del medi menys concentrat en soluts al més concentrat.</p></div>
+  </div>
+  <h3>Gastant energia</h3>
+  <div class="grid">
+    <div class="card"><h3>Transport actiu</h3><p>Passa per proteïnes, però <b>en contra de la concentració</b> (del menys al més concentrat). Per això necessita <b>energia</b>.</p></div>
+    <div class="card"><h3>Endocitosi</h3><p>La cèl·lula <b>engloba</b> una substància, en forma una bossa (<b>vesícula</b>) i la digereix a dins.</p></div>
+    <div class="card"><h3>Exocitosi</h3><p>La cèl·lula <b>expulsa</b> una substància cap a fora amb una vesícula (com si la «vomités»).</p></div>
+  </div>
+  <div class="fix">Als apunts, el transport actiu era «igual que l'osmosi però no la fa l'aigua». La diferència real és que va en contra de la concentració i gasta energia. L'exocitosi expulsa substàncies de la cèl·lula (no només «material estrany»).</div>
+  <h3>Tres tipus de medi (cèl·lula animal)</h3>
+  <div class="grid">
+    <div class="card"><h3>Isotònic</h3><p>La concentració de fora és igual que la de dins. No cal regular res.</p></div>
+    <div class="card"><h3>Hipertònic</h3><p>Fora hi ha <b>més concentració</b> que dins. L'aigua <b>surt</b> i la cèl·lula es desinfla i s'arruga.</p></div>
+    <div class="card"><h3>Hipotònic</h3><p>Dins hi ha <b>més concentració</b> que fora. L'aigua <b>entra</b> i la cèl·lula s'infla (pot rebentar).</p></div>
+  </div>
+</section>
+
+<section id="t2">
+  <h2><small>Tema 2</small>Nutrició</h2>
+  <div class="grid">
+    <div class="card"><h3>Nutrició</h3><p>Assimilació dels nutrients: conjunt de processos per absorbir-los.</p></div>
+    <div class="card"><h3>Alimentació</h3><p>La part externa de la nutrició: el que mengem voluntàriament. És ingerir aliments.</p></div>
+  </div>
+  <h3>Aparells implicats</h3>
+  <ul>
+    <li><b>Digestiu:</b> digereix els aliments (estómac…).</li>
+    <li><b>Circulatori:</b> transporta els nutrients per la sang.</li>
+    <li><b>Respiratori:</b> expulsa el diòxid de carboni.</li>
+    <li><b>Excretor:</b> elimina residus (orina).</li>
+  </ul>
+  <div class="card">
+    <h3>Nutrients</h3>
+    <p>Substàncies dels aliments que tot ésser viu necessita per fer les tres funcions vitals (nutrició, relació i reproducció). Són importants pel <b>metabolisme</b>, és a dir, per obtenir energia.</p>
+    <p><span class="pill g">Macronutrients</span> els consumim en quantitats grans: <b>glúcids, lípids, proteïnes i aigua</b>.</p>
+    <p><span class="pill g">Micronutrients</span> els consumim en quantitats petites: <b>vitamines i minerals</b>.</p>
+  </div>
+  <div class="fix">Als apunts, la llista de macronutrients repetia l'aigua i no hi havia les proteïnes.</div>
+</section>
+
+<section id="macro">
+  <h2><small>Tema 2</small>Macronutrients</h2>
+
+  <h3>Glúcids (hidrats de carboni)</h3>
+  <p>Són la <b>font d'energia principal</b>. El cervell funciona sobretot amb glucosa.</p>
+  <div class="grid">
+    <div class="card"><h3>Simples</h3><p>Tot el que és molt dolç: sucre, mel, llet, refrescos. Pugen <b>ràpid</b> el sucre a la sang i també baixa ràpid.</p></div>
+    <div class="card"><h3>Complexos</h3><p>Més difícils de digerir. Donen energia <b>gradual</b>: pasta, arròs, poma, quinoa.</p></div>
+    <div class="card"><h3>La fibra</h3><p>Regula el trànsit intestinal, frena els pujos de glucosa i ajuda a baixar el colesterol LDL. És d'origen vegetal: verdures, fruita (kiwi), pa integral.</p></div>
+  </div>
+
+  <h3>Lípids (greixos)</h3>
+  <ul>
+    <li>Emmagatzemen greix: <b>font d'energia secundària</b>.</li>
+    <li>Formen la membrana plasmàtica.</li>
+    <li>Protegeixen i esmorteeixen els òrgans.</li>
+    <li>Serveixen per fer hormones.</li>
+    <li>Transporten els àcids grassos essencials i les vitamines A, D, E, K.</li>
+  </ul>
+  <div class="fix">Als apunts, la línia del transport deia «aminoàcids essencials». Els lípids transporten àcids grassos essencials; els aminoàcids són de les proteïnes.</div>
+  <div class="grid">
+    <div class="card"><h3>Saturats <span class="pill p">LDL</span></h3><p>Majoritàriament d'origen animal. No n'hem d'abusar: generen <b>LDL (colesterol dolent)</b>.</p><p>Carn vermella, embotit, formatge, llet. 1-2 cops per setmana.</p><p>Excepció: l'oli de coco i el de palma són vegetals però també saturats.</p></div>
+    <div class="card"><h3>Insaturats <span class="pill g">HDL</span></h3><p>Majoritàriament d'origen vegetal. Es consumeixen cada dia: generen <b>HDL (colesterol bo)</b>.</p><p>Oli d'oliva verge, fruits secs, peix, alvocat, tonyina.</p></div>
+    <div class="card"><h3>Ultraprocessats</h3><p>Molt tractats industrialment: patates de bossa, bacon, bolleria, frankfurt, paté.</p></div>
+  </div>
+  <div class="fix">Als apunts posava que l'oli de coco i palma són «d'origen animal». Són vegetals; són l'excepció dels saturats.</div>
+
+  <h3>Colesterol</h3>
+  <div class="card">
+    <div class="eq">Colesterol total = LDL + HDL · ha de ser menor de 200 mg/dL</div>
+    <p><b>LDL (dolent):</b> s'acumula i forma taps a les artèries (ateromes) → <b>ateroesclerosi</b> → infart (cor) o ictus (cervell).</p>
+    <p><b>HDL (bo):</b> agafa el colesterol LDL i el transporta fins eliminar-lo. S'augmenta consumint insaturats i fent exercici.</p>
+  </div>
+  <div class="fix">Als apunts posava «mg/mL». La unitat correcta és mg/dL. La nota «50/55 … 30%» de la pàgina no s'entenia i l'he deixada fora; mira-la al quadern.</div>
+
+  <h3>Proteïnes</h3>
+  <ul>
+    <li>Funció principal: <b>formar, mantenir i reparar teixits</b>.</li>
+    <li>Necessitem un 10-15% del total d'aliments. L'excés no es guarda com a proteïna: es transforma en energia o en greix.</li>
+    <li>Estan formades per <b>20 aminoàcids</b>: <b>11 no essencials</b> (el cos els fabrica) i <b>9 essencials</b> (només els obtenim de la dieta).</li>
+  </ul>
+  <div class="grid">
+    <div class="card"><h3>Alt valor biològic</h3><p>Tenen molts aminoàcids essencials (les necessitem més): carn, peix, ous i llet. La clara d'ou és el cas més clar.</p></div>
+    <div class="card"><h3>Baix valor biològic</h3><p>Tenen alguns aminoàcids essencials, però no tots: llegums.</p></div>
+  </div>
+  <div class="fix">Als apunts, la raó de només necessitar poca proteïna era «perquè totes les proteïnes les emmagatzemem». No s'emmagatzemen: l'excés es transforma.</div>
+
+  <h3>Aigua</h3>
+  <ul>
+    <li>Sense aigua no es pot viure. Representa uns 70% de la massa del cos.</li>
+    <li>Transporta nutrients i residus (a través del plasma sanguini).</li>
+    <li>Quan suem, regula la temperatura del cos.</li>
+    <li>Forma el citoplasma cel·lular.</li>
+  </ul>
+</section>
+
+<section id="micro">
+  <h2><small>Tema 2</small>Micronutrients</h2>
+  <div class="grid">
+    <div class="card"><h3>Vitamines liposolubles</h3><ul><li>Es dissolen en els lípids (greixos).</li><li>S'emmagatzemen als teixits i al fetge.</li><li>Un excés dona malalties metabòliques.</li></ul></div>
+    <div class="card"><h3>Vitamines hidrosolubles</h3><ul><li>Es dissolen en aigua.</li><li>No s'emmagatzemen: s'expulsen per l'orina.</li><li>Cal consumir-les cada dia; si en falten, pot haver-hi malalties.</li><li>C: reforça les defenses. B12.</li></ul></div>
+    <div class="card"><h3>Minerals</h3><p>Na, Mg, Fe, K, Ca, P, F… Tenen funció reguladora i estructural.</p><ul><li><b>Calci (Ca):</b> contracció muscular, ossos i transmissió nerviosa. En trobem als làctics.</li><li><b>Fòsfor (P):</b> forma els ossos, l'ATP (energia) i l'ADN. En trobem a carns i làctics.</li></ul></div>
+  </div>
+</section>
+
+<section id="plat">
+  <h2><small>Tema 2</small>El plat saludable</h2>
+  <p>Un plat que incorpora tots els nutrients que necessita l'organisme.</p>
+  <style>
+    .plate{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+    .pie{width:200px;height:200px;border-radius:50%;flex:none;background:conic-gradient(#2f9e44 0 30%,#e8590c 30% 50%,#d9a441 50% 75%,#b5383f 75% 100%);border:6px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+    .legend{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+    .legend li{display:flex;gap:10px;align-items:center;margin:0}
+    .legend i{width:14px;height:14px;border-radius:4px;flex:none}
+  </style>
+  <div class="card plate">
+    <div class="pie" role="img" aria-label="Plat: 30% verdures, 20% fruita, 25% glúcids, 25% proteïna"></div>
+    <ul class="legend">
+      <li><i style="background:#2f9e44"></i><b>30%</b> Verdures</li>
+      <li><i style="background:#e8590c"></i><b>20%</b> Fruita</li>
+      <li><i style="background:#d9a441"></i><b>25%</b> Glúcids (cereals, millor integrals)</li>
+      <li><i style="background:#b5383f"></i><b>25%</b> Proteïna saludable</li>
+    </ul>
+  </div>
+  <div class="fix">Als apunts, el percentatge de verdures no es llegia bé. L'he posat al 30% perquè les quatre parts sumin 100% (és el plat de Harvard); confirma-ho amb el que va dir el professor.</div>
+  <div class="card">
+    <h3>Pràctica</h3>
+    <p>Pèsols → <b>verdures</b> · Puré de patata → <b>glúcids</b> · Síndria → <b>fruita</b> · Carn → <b>proteïna</b>.</p>
+  </div>
+</section>
+
+<style>
+.deckwrap{display:grid;gap:12px;justify-items:center}
+.flip{width:100%;max-width:520px;min-height:200px;perspective:900px;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit}
+.flip .in{position:relative;width:100%;min-height:200px;transform-style:preserve-3d;transition:transform .5s}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;font-size:18px;border:1px solid var(--line)}
+.face.q{background:var(--card);font-family:var(--f-display);font-weight:600;font-size:21px}
+.face.a{background:var(--accent);color:#fff;transform:rotateY(180deg)}
+:root[data-theme="dark"] .face.a{color:#06231a}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}
+.btn{font:500 15px var(--f-body);border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:10px;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#fff}
+.count{color:var(--muted);font-size:14px}
+.qbox{max-width:620px}
+.qtext{font:600 20px var(--f-display);margin:8px 0 14px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;font:400 16px var(--f-body);border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:12px 14px;border-radius:12px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.right{border-color:var(--ok);background:var(--accent-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--pink-soft)}
+.opt:disabled{cursor:default}
+.explain{margin-top:12px;padding:10px 14px;border-radius:10px;background:var(--accent-soft);font-size:15px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:8px}
+.bar i{display:block;height:100%;background:var(--pink);width:0;transition:width .3s}
+.score{font:800 44px var(--f-display);color:var(--pink)}
+</style>
+<section id="targetes">
+  <h2><small>Repàs</small>Targetes de memòria</h2>
+  <p>Llegeix la pregunta, intenta respondre-la de memòria i toca la targeta per veure la resposta.</p>
+  <div class="deckwrap">
+    <button class="flip" id="flip" aria-label="Gira la targeta"><div class="in"><div class="face q" id="fq"></div><div class="face a" id="fa"></div></div></button>
+    <div class="ctrl"><button class="btn" id="prev">← Anterior</button><span class="count" id="fcount"></span><button class="btn" id="next">Següent →</button><button class="btn" id="shuf">Barreja</button></div>
+  </div>
+</section>
+
+<section id="test">
+  <h2><small>Autoavaluació</small>Test</h2>
+  <div class="card qbox" id="quiz"></div>
+</section>
+
+<section id="correccions">
+  <h2><small>Resum</small>Què s'ha corregit</h2>
+  <div class="card"><ul>
+    <li>Els <b>fongs</b> són eucariotes, no procariotes.</li>
+    <li>Protons, neutrons i electrons formen <b>àtoms</b>; una <b>molècula</b> és molt més petita que una cèl·lula.</li>
+    <li>L'ADN és una <b>doble hèlix</b>.</li>
+    <li>El <b>Golgi</b> envia vesícules cap a l'exterior o altres zones de la cèl·lula.</li>
+    <li>La respiració cel·lular també produeix <b>diòxid de carboni</b>.</li>
+    <li>A l'<b>anafase</b> es separen les còpies dels cromosomes; no es «parteixen».</li>
+    <li><b>Transport actiu</b> i <b>exocitosi</b> explicats amb la seva idea correcta.</li>
+    <li>Macronutrients: glúcids, lípids, proteïnes i aigua (sense repetir l'aigua).</li>
+    <li>Els lípids transporten <b>àcids grassos essencials</b>; l'oli de coco i palma són <b>vegetals</b> saturats.</li>
+    <li>Colesterol total en <b>mg/dL</b>.</li>
+    <li>L'excés de proteïnes <b>no s'emmagatzema</b> com a proteïna.</li>
+  </ul>
+  <p style="color:var(--muted);font-size:14px;margin-bottom:0">Pàgines 5 i 7 del quadern no s'han inclòs perquè no estaven a les fotos.</p></div>
+</section>
+</main>
+
+<script>
+// Navegació
+document.querySelectorAll('nav.chips button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.getAttribute('data-go'));
+    if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+
+// Targetes
+var cards=[
+ ["Quines són les tres funcions vitals?","Relació, nutrició i reproducció."],
+ ["Diferència entre cèl·lula eucariota i procariota","Eucariota: amb nucli (humans, animals, plantes, fongs). Procariota: sense nucli (bacteris)."],
+ ["Què és un teixit? I un òrgan?","Teixit: conjunt de cèl·lules. Òrgan: conjunt de teixits."],
+ ["Aparell o sistema?","Aparell: òrgans diferents amb funcions diferents. Sistema: òrgans del mateix teixit amb la mateixa funció."],
+ ["Població i ecosistema","Població: individus de la mateixa espècie. Ecosistema: les poblacions i el medi on viuen."],
+ ["Quines biomolècules formen la cèl·lula?","Glúcids, lípids, proteïnes i àcids nucleics."],
+ ["Quants cromosomes tenim al cos humà?","46."],
+ ["Quines són les «lletres» de l'ADN?","A, T, C i G."],
+ ["Funció dels ribosomes","Fabriquen les proteïnes."],
+ ["Funció dels mitocondris","Són el centre d'energia: extreuen l'energia dels nutrients."],
+ ["Quins orgànuls només té la cèl·lula vegetal?","Paret cel·lular i cloroplasts."],
+ ["Quin orgànul només té la cèl·lula animal?","Els centríols."],
+ ["Què és la diferenciació cel·lular?","Quan les cèl·lules adopten estructura, forma i funció diferents, tot i tenir el mateix ADN."],
+ ["Catabolisme","Trenca molècules complexes en simples i obté energia."],
+ ["Anabolisme","Construeix molècules complexes a partir de simples (biosíntesi) i gasta energia."],
+ ["Respiració cel·lular","Dins del mitocondri: glucosa + oxigen → energia + diòxid de carboni + aigua."],
+ ["Fases de la mitosi, en ordre","Interfase, profase, metafase, anafase, telofase."],
+ ["Què passa a la metafase?","Els cromosomes se situen al centre de la cèl·lula."],
+ ["Què és l'homeòstasi?","Mantenir constants les condicions internes de la cèl·lula tot i els canvis de fora."],
+ ["Difusió simple","Passa del medi més concentrat al menys concentrat, sense energia."],
+ ["Osmosi","Moviment de l'aigua del medi menys concentrat al més concentrat."],
+ ["Medi hipertònic","Hi ha més concentració fora: l'aigua surt i la cèl·lula s'arruga."],
+ ["Medi hipotònic","Hi ha més concentració dins: l'aigua entra i la cèl·lula s'infla."],
+ ["Transport actiu","Va en contra de la concentració per un canal i necessita energia."],
+ ["Endocitosi i exocitosi","Endocitosi: la cèl·lula engloba una substància en una vesícula. Exocitosi: l'expulsa cap a fora."],
+ ["Nutrició o alimentació?","Alimentació: ingerir aliments (voluntari). Nutrició: assimilar els nutrients."],
+ ["Macronutrients i micronutrients","Macro: glúcids, lípids, proteïnes i aigua. Micro: vitamines i minerals."],
+ ["Glúcids simples o complexos?","Simples: energia ràpida (sucre, mel). Complexos: energia gradual (pasta, arròs)."],
+ ["Per a què serveix la fibra?","Regula el trànsit intestinal, frena els pujos de glucosa i ajuda contra el colesterol LDL."],
+ ["Lípids saturats o insaturats?","Saturats: generen LDL (carn vermella, embotit); 1-2 cops/setmana. Insaturats: generen HDL (oli d'oliva, fruits secs, peix); cada dia."],
+ ["LDL i HDL","LDL: colesterol dolent, forma taps (ateroesclerosi). HDL: colesterol bo, el transporta per eliminar-lo."],
+ ["Aminoàcids essencials","N'hi ha 9 d'essencials (només de la dieta) i 11 de no essencials."],
+ ["Proteïnes d'alt valor biològic","Carn, peix, ous i llet: molts aminoàcids essencials."],
+ ["Vitamines liposolubles o hidrosolubles?","Liposolubles: es dissolen en greix i s'emmagatzemen (A, D, E, K). Hidrosolubles: en aigua, s'eliminen per l'orina (C, B)."],
+ ["Percentatges del plat saludable","30% verdures, 20% fruita, 25% glúcids, 25% proteïna."]
+];
+var order=cards.map(function(_,i){return i;}), pos=0;
+var flip=document.getElementById('flip');
+function showCard(){
+  var c=cards[order[pos]];
+  document.getElementById('fq').textContent=c[0];
+  document.getElementById('fa').textContent=c[1];
+  document.getElementById('fcount').textContent=(pos+1)+' / '+cards.length;
+  flip.classList.remove('on');
+}
+flip.addEventListener('click',function(){flip.classList.toggle('on');});
+document.getElementById('next').addEventListener('click',function(){pos=(pos+1)%cards.length;showCard();});
+document.getElementById('prev').addEventListener('click',function(){pos=(pos-1+cards.length)%cards.length;showCard();});
+document.getElementById('shuf').addEventListener('click',function(){
+  for(var i=order.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=order[i];order[i]=order[j];order[j]=t;}
+  pos=0;showCard();
+});
+showCard();
+
+// Test
+var Q=[
+ ["Quines són les tres funcions vitals?",["Relació, nutrició i reproducció","Respiració, digestió i circulació","Nutrició, creixement i moviment"],0,"Totes les cèl·lules fan relació, nutrició i reproducció."],
+ ["Quina d'aquestes és una cèl·lula procariota?",["Un bacteri","Un fong","Una cèl·lula de planta"],0,"Els procariotes no tenen nucli. Els fongs són eucariotes."],
+ ["A quin nivell d'organització pertany una roureda?",["Pluricel·lular","Població","Ecosistema"],1,"Una roureda és un conjunt d'individus de la mateixa espècie: una població."],
+ ["Quin orgànul fabrica les proteïnes?",["Mitocondris","Lisosomes","Ribosomes"],2,"Els ribosomes sintetitzen proteïnes."],
+ ["Quin orgànul és exclusiu de la cèl·lula vegetal?",["Cloroplast","Nucli","Mitocondri"],0,"Els cloroplasts fan la fotosíntesi, i la paret cel·lular també és només vegetal."],
+ ["Quants cromosomes té una cèl·lula humana?",["23","46","64"],1,"46 cromosomes (23 parells)."],
+ ["Què fa el catabolisme?",["Construeix molècules complexes gastant energia","Trenca molècules complexes i obté energia","Copia l'ADN"],1,"Catabolisme = degradació amb obtenció d'energia."],
+ ["Què fa l'anabolisme?",["Construeix molècules complexes gastant energia","Trenca molècules per obtenir energia","Elimina residus"],0,"Anabolisme = biosíntesi, gasta energia."],
+ ["En quina fase de la mitosi se situen els cromosomes al centre?",["Profase","Metafase","Anafase"],1,"A la metafase els cromosomes s'alineen al centre."],
+ ["Què passa en un medi hipertònic?",["L'aigua entra i la cèl·lula s'infla","No passa res","L'aigua surt i la cèl·lula s'arruga"],2,"Hi ha més concentració fora, així que l'aigua surt."],
+ ["Què caracteritza el transport actiu?",["Necessita energia","No usa proteïnes","Només el fa l'aigua"],0,"Va en contra de la concentració i gasta energia."],
+ ["Què és l'endocitosi?",["La cèl·lula expulsa una substància","La cèl·lula engloba una substància en una vesícula","La cèl·lula es divideix"],1,"Endocitosi = entrada amb vesícula; exocitosi = sortida."],
+ ["Quin d'aquests és un glúcid complex?",["Mel","Arròs","Refresc de cola"],1,"L'arròs, la pasta i la quinoa són glúcids complexos."],
+ ["Quin colesterol s'acumula i pot causar ateroesclerosi?",["LDL","HDL","Els dos per igual"],0,"LDL és el colesterol dolent."],
+ ["Quants aminoàcids són essencials?",["11","20","9"],2,"De 20 aminoàcids, 9 són essencials."],
+ ["Quina és una vitamina hidrosoluble?",["Vitamina A","Vitamina C","Vitamina D"],1,"La C es dissol en aigua i no s'emmagatzema."],
+ ["Quina part del plat saludable ocupa la proteïna?",["25%","10%","50%"],0,"Proteïna 25%, glúcids 25%, verdures 30% i fruita 20%."],
+ ["Quin d'aquests greixos és insaturat?",["Embotit","Oli d'oliva verge","Mantega"],1,"Els insaturats són d'origen vegetal (i peix) i generen HDL."]
+];
+var qi=0, score=0, quizOrder=[];
+var box=document.getElementById('quiz');
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function startQuiz(){quizOrder=shuffle(Q.map(function(_,i){return i;}));qi=0;score=0;renderQ();}
+function renderQ(){
+  if(qi>=quizOrder.length){
+    box.innerHTML='<div class="score">'+score+' / '+Q.length+'</div><p>'+(score>=Q.length*0.8?'Molt bé! Ho domines.':score>=Q.length*0.5?'Vas bé. Repassa les targetes dels errors.':'Cal repassar una mica més els apunts.')+'</p><button class="btn main" id="again">Torna-ho a provar</button>';
+    document.getElementById('again').addEventListener('click',startQuiz);
+    return;
+  }
+  var q=Q[quizOrder[qi]];
+  var idx=shuffle(q[1].map(function(_,i){return i;}));
+  var html='<div class="bar"><i style="width:'+(qi/quizOrder.length*100)+'%"></i></div><div class="count">Pregunta '+(qi+1)+' de '+quizOrder.length+'</div><div class="qtext">'+q[0]+'</div><div class="opts">';
+  idx.forEach(function(i){html+='<button class="opt" data-i="'+i+'">'+q[1][i]+'</button>';});
+  html+='</div><div id="fb"></div>';
+  box.innerHTML=html;
+  box.querySelectorAll('.opt').forEach(function(b){
+    b.addEventListener('click',function(){
+      var chosen=+b.getAttribute('data-i');
+      box.querySelectorAll('.opt').forEach(function(o){
+        o.disabled=true;
+        if(+o.getAttribute('data-i')===q[2]){o.classList.add('right');}
+      });
+      if(chosen===q[2]){score++;}else{b.classList.add('wrong');}
+      document.getElementById('fb').innerHTML='<div class="explain"><b>'+(chosen===q[2]?'Correcte.':'No és aquesta.')+'</b> '+q[3]+'</div><p><button class="btn main" id="nx">'+(qi+1>=quizOrder.length?'Veure resultat':'Següent')+'</button></p>';
+      document.getElementById('nx').addEventListener('click',function(){qi++;renderQ();});
+    });
+  });
+}
+startQuiz();
+</script>
+</body>
+</html>
