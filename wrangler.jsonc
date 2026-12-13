@@ -1,0 +1,12 @@
+{
+  // Configuración para Cloudflare Workers: publica solo la página (index.html)
+  "name": "estudia-biologia",
+  "compatibility_date": "2025-01-01",
+  "build": {
+    // Copia index.html a dist/ para no publicar archivos internos del repositorio
+    "command": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('index.html','dist/index.html')\""
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}
